@@ -30,6 +30,22 @@ public class ValidateCheckDigits {
                 System.out.println("Account Number Validation");
                 System.out.println("-------------------------");
                 
-
+                while (fileInput.hasNextLine()) {
+                    String accountNumber = fileInput.nextLine().trim();
+                    
+                    if (accountNumber.length() != 6) {
+                        System.out.println(accountNumber + " - INVALID");
+                        continue;
+                    }
+                    
+                    if (!accountNumber.matches("\\d{6}")) {
+                        System.out.println(accountNumber + " - INVALID");
+                        continue;
+                    }
+                    
+                    int sum = 0;
+                    
+                    
+        }
     }
 }
