@@ -45,7 +45,26 @@ public class ValidateCheckDigits {
                     
                     int sum = 0;
                     
+                    for (int i = 0; i < 5; i++) {
+                        sum += Character.getNumericValue(accountNumber.charAt(i));
+                    }
                     
-        }
+                    int lastDigit = Character.getNumericValue(accountNumber.charAt(5));
+                    
+                    int remainder = sum % 10;
+                    
+                    if (remainder == lastDigit) {
+                        
+                        System.out.println(accountNumber + " - VALID");
+                        
+                        output.println(accountNumber);
+                        
+                    } else {
+                        
+                        System.out.println(accountNumber + " - INVALID");
+                    }
+                }
+            }
+            
     }
 }
