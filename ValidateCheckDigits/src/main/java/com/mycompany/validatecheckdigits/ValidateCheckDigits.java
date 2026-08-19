@@ -1,0 +1,35 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ */
+
+package com.mycompany.validatecheckdigits;
+
+/**
+ *
+ * @author Solo
+ */
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.io.PrintWriter;
+import java.util.Scanner;
+
+public class ValidateCheckDigits {
+
+    public static void main(String[] args) {
+
+
+        String inputFile = "accounts.txt";
+        String outputFile = "validAccounts.txt";
+
+        try {
+
+            PrintWriter output;
+
+            try (Scanner fileInput = new Scanner(new File(inputFile))) {
+                output = new PrintWriter(outputFile);
+                System.out.println("Account Number Validation");
+                System.out.println("-------------------------");
+                
+
+    }
+}
