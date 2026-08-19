@@ -65,6 +65,17 @@ public class ValidateCheckDigits {
                     }
                 }
             }
-            
+            output.close();
+
+            System.out.println();
+            System.out.println("Validation complete.");
+            System.out.println("Valid account numbers were written to: "
+                    + outputFile);
+
+        } catch (FileNotFoundException e) {
+
+            System.out.println("Error: Input file could not be found.");
+            System.out.println("Make sure accounts.txt is in the correct folder.");
+        }
     }
 }
